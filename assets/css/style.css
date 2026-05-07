@@ -1,0 +1,8 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ git config --global user.email "nassarandriamiandry@gmail.com"
+ git config --global user.name "ranasa"
